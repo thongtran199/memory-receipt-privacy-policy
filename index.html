@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Memory Receipt</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #FDFCF8;
+    --fg: #1A1A1A;
+    --muted: #5A5A5A;
+    --rule: #1A1A1A;
+    --link: #1A1A1A;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Courier New", Courier, monospace;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.4rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 0.25rem;
+    border-bottom: 2px solid var(--rule);
+    padding-bottom: 0.75rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 0 0 2rem;
+  }
+  h2 {
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    margin: 2rem 0 0.75rem;
+  }
+  p, li { font-size: 0.95rem; }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--link); }
+  code {
+    font-family: inherit;
+    background: rgba(0, 0, 0, 0.06);
+    padding: 0 0.2em;
+  }
+  .rule {
+    border: none;
+    border-top: 1px dashed var(--rule);
+    margin: 2.5rem 0;
+  }
+  .disclaimer {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2.5rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Memory Receipt · Last updated: 2026-08-23</p>
+
+  <p>
+    Memory Receipt ("the app") is a retro-receipt memory creator for couples and
+    travelers. This page explains what data the app collects, how it is used, and
+    what stays entirely on your device.
+  </p>
+
+  <h2>Summary</h2>
+  <p>
+    The app has no accounts, no backend server, and no developer-operated
+    analytics. Everything you create is processed on your device. The only data
+    collected about you is collected by Google AdMob in order to show ads.
+  </p>
+
+  <h2>What the app does not collect</h2>
+  <ul>
+    <li>No account, sign-in, name, or email address is ever requested.</li>
+    <li>No servers are operated by the developer. The app has no backend.</li>
+    <li>
+      Photos you add to a receipt are read, cropped, and converted to a dotted
+      black-and-white image entirely on your device. They are never uploaded
+      anywhere by the app.
+    </li>
+    <li>
+      Receipt content you type — store or place name, items, prices, customer
+      name, notes, and the date and time — stays on your device and is not
+      transmitted to the developer.
+    </li>
+    <li>The app contains no developer analytics, crash reporting, or tracking SDK.</li>
+  </ul>
+
+  <h2>What the app does collect</h2>
+  <p>
+    The app shows ads using Google AdMob. To serve and measure ads, AdMob and its
+    partners may collect:
+  </p>
+  <ul>
+    <li>Advertising ID (a resettable device identifier).</li>
+    <li>
+      Coarse technical and usage information — such as approximate location
+      derived from IP address, device model, operating system version, and ad
+      interaction events — used for ad delivery, measurement, and fraud
+      prevention.
+    </li>
+  </ul>
+  <p>
+    This data is collected by Google, not by the developer directly, and is
+    governed by
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+    The developer does not receive, store, or have access to your Advertising ID
+    or any other identifier collected by AdMob.
+  </p>
+  <p>
+    You can reset your Advertising ID or opt out of ad personalization in your
+    device's settings, under <em>Settings → Google → Ads</em>, and manage
+    ad data held by Google at
+    <a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>.
+  </p>
+
+  <h2>Internet access</h2>
+  <p>
+    The app declares the <code>INTERNET</code> and
+    <code>ACCESS_NETWORK_STATE</code> permissions. These are used solely by the
+    Google AdMob SDK to request ads and to check whether a network connection is
+    available. The app makes no other network requests: it does not contact any
+    developer server, and it never uploads your photos, receipt content, or
+    settings.
+  </p>
+
+  <h2>Photo access</h2>
+  <p>
+    The app does not request broad access to your photo library, and declares no
+    <code>READ_MEDIA_IMAGES</code> or <code>READ_EXTERNAL_STORAGE</code>
+    permission. When you choose a photo, the system's own picker hands the app
+    read access to that single image only. Cropping is done on-device by an
+    open-source library that performs no network communication.
+  </p>
+
+  <h2>The barcode on your receipt</h2>
+  <p>
+    Each generated receipt includes a real, scannable Code&nbsp;128 barcode. It
+    encodes only the date and time you set for that receipt, as a plain
+    <code>YYYYMMDDHHMMSS</code> number — for example
+    <code>20260818221005</code>. It contains no personal information and no
+    device identifier.
+  </p>
+  <p>
+    Because it is a working barcode, anyone who can see the finished image can
+    scan it and read that date and time. Keep this in mind before sharing a
+    receipt publicly.
+  </p>
+
+  <h2>Data stored on your device</h2>
+  <p>The app stores the following locally, and nothing else:</p>
+  <ul>
+    <li>
+      Two small preferences: the language you chose, and whether you have
+      already seen the intro screen.
+    </li>
+    <li>
+      Receipt images you explicitly choose to save, written to your device's
+      <code>Pictures/MemoryReceipt/</code> folder.
+    </li>
+  </ul>
+  <p>
+    The receipt you are editing is held in memory only and is discarded when you
+    close the app, unless you save it as an image yourself.
+  </p>
+
+  <h2>Deleting your data</h2>
+  <p>
+    Because the developer holds no data about you, there is nothing for the
+    developer to delete. Uninstalling the app removes its preferences; if Android
+    backup is enabled on your device, those preferences may be restored by the
+    system if you reinstall. Receipt images you saved stay in your gallery after
+    uninstalling, because they are your files — delete them from your gallery app
+    if you want them gone.
+  </p>
+
+  <h2>Storage permission</h2>
+  <p>
+    On devices running Android 9 (API 28) or earlier, the app requests
+    permission to write image files, used only to save the receipt image you
+    create into your device's Pictures folder. On Android 10 and later, this
+    permission is not requested — saving uses the system's scoped storage
+    instead.
+  </p>
+
+  <h2>Children's privacy</h2>
+  <p>
+    The app is not directed at children, is not intended for users under 13
+    (or the minimum age required in your country), and does not knowingly
+    collect information from children.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes, the "Last updated" date above will change
+    accordingly.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy can be sent to
+    <a href="mailto:thongtranr27@gmail.com">thongtranr27@gmail.com</a>.
+  </p>
+
+  <hr class="rule">
+  <p class="disclaimer">
+    This document was drafted from the app's actual permissions and SDK
+    integrations and is not a substitute for legal advice.
+  </p>
+</main>
+</body>
+</html>
