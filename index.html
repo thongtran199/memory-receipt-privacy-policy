@@ -68,7 +68,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Memory Receipt · Last updated: 2026-12-10</p>
+  <p class="meta">Memory Receipt · Last updated: 2026-12-12</p>
 
   <p>
     Memory Receipt ("the app") is a retro-receipt memory creator for couples and
@@ -149,11 +149,11 @@
 
   <h2>Photo access</h2>
   <p>
-    The app does not request broad access to your photo library, and declares no
-    <code>READ_MEDIA_IMAGES</code> or <code>READ_EXTERNAL_STORAGE</code>
-    permission. When you choose a photo, the system's own picker hands the app
-    read access to that single image only. Cropping is done on-device by an
-    open-source library that performs no network communication.
+    The app does not request broad access to your photo library and does not
+    declare <code>READ_MEDIA_IMAGES</code> or <code>READ_EXTERNAL_STORAGE</code>.
+    When you choose a photo, Android's photo picker grants access to the selected
+    image. Cropping and receipt rendering happen on your device. The app does not
+    upload the selected photo.
   </p>
 
   <h2>The barcode on your receipt</h2>
@@ -171,39 +171,45 @@
   </p>
 
   <h2>Data stored on your device</h2>
-  <p>The app stores the following locally, and nothing else:</p>
+  <p>The app keeps these items on your device:</p>
   <ul>
     <li>
-      Two small preferences: the language you chose, and whether you have
-      already seen the intro screen.
+      Small preferences recording whether you completed the language selection
+      and whether you have seen the introductory guide. Your chosen app language
+      is also managed by Android's app-language system.
     </li>
     <li>
       Receipt images you explicitly choose to save, written to your device's
-      <code>Pictures/MemoryReceipt/</code> folder.
+      public <code>Pictures/MemoryReceipt/</code> folder and visible in your
+      photos/gallery app.
     </li>
   </ul>
   <p>
-    The receipt you are editing is held in memory only and is discarded when you
-    close the app, unless you save it as an image yourself.
+    Receipt details and the selected photo are held in the current editing
+    session and are not saved as an editable receipt by the app. If you leave or
+    close the session before saving, those details may be lost. Android device
+    backup may preserve eligible app preferences according to your device and
+    account backup settings.
   </p>
 
   <h2>Deleting your data</h2>
   <p>
     Because the developer holds no data about you, there is nothing for the
-    developer to delete. Uninstalling the app removes its preferences; if Android
-    backup is enabled on your device, those preferences may be restored by the
-    system if you reinstall. Receipt images you saved stay in your gallery after
+    developer to delete. Uninstalling the app removes its local preferences;
+    Android backup may restore eligible preferences if enabled on your device.
+    Receipt images you saved stay in your gallery after
     uninstalling, because they are your files — delete them from your gallery app
     if you want them gone.
   </p>
 
   <h2>Storage permission</h2>
   <p>
-    On devices running Android 9 (API 28) or earlier, the app requests
-    permission to write image files, used only to save the receipt image you
-    create into your device's Pictures folder. On Android 10 and later, this
-    permission is not requested — saving uses the system's scoped storage
-    instead.
+    On Android 8 or 9 (API 26–28), the app can request
+    <code>WRITE_EXTERNAL_STORAGE</code> when you save a receipt. This permission
+    is used to write the image to <code>Pictures/MemoryReceipt/</code>; it does
+    not grant broad photo-library reading access. On Android 10 and later, the
+    app does not request this permission and saves through Android's MediaStore
+    scoped-storage system.
   </p>
 
   <h2>Children's privacy</h2>
