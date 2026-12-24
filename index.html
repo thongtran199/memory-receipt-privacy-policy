@@ -68,7 +68,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Memory Receipt · Last updated: 2026-12-12</p>
+  <p class="meta">Memory Receipt · Last updated: 2026-12-24</p>
 
   <p>
     Memory Receipt ("the app") is a retro-receipt memory creator for couples and
@@ -147,6 +147,16 @@
     settings.
   </p>
 
+  <h2>Country and language</h2>
+  <p>
+    To suggest a language the first time you open the app, the app reads the
+    two-letter country code of your mobile network or SIM card, or else the
+    region in your phone's language setting. This happens on your device. It
+    does not use GPS or request a location permission, and the country is never
+    sent anywhere. You can pick another language on that screen or later in
+    Settings.
+  </p>
+
   <h2>Photo access</h2>
   <p>
     The app does not request broad access to your photo library and does not
@@ -158,16 +168,18 @@
 
   <h2>The barcode on your receipt</h2>
   <p>
-    Each generated receipt includes a real, scannable Code&nbsp;128 barcode. It
-    encodes only the date and time you set for that receipt, as a plain
-    <code>YYYYMMDDHHMMSS</code> number — for example
-    <code>20260818221005</code>. It contains no personal information and no
-    device identifier.
+    Each generated receipt includes a real, scannable PDF417 barcode. It holds
+    three things printed on that receipt: the store or place name, the date and
+    time, and the customer name if you entered one. If that text is longer than
+    1,000 characters, or too long for the barcode, the receipt instead prints a
+    Code&nbsp;128 barcode that holds only the date and time. Items, prices, the
+    note and the photo are not in the barcode, and it contains no device
+    identifier.
   </p>
   <p>
     Because it is a working barcode, anyone who can see the finished image can
-    scan it and read that date and time. Keep this in mind before sharing a
-    receipt publicly.
+    scan it and read the store or place name, the date and time, and the
+    customer name. Keep this in mind before sharing a receipt publicly.
   </p>
 
   <h2>Data stored on your device</h2>
