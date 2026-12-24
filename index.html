@@ -168,18 +168,16 @@
 
   <h2>The barcode on your receipt</h2>
   <p>
-    Each generated receipt includes a real, scannable PDF417 barcode. It holds
-    three things printed on that receipt: the store or place name, the date and
-    time, and the customer name if you entered one. If that text is longer than
-    1,000 characters, or too long for the barcode, the receipt instead prints a
-    Code&nbsp;128 barcode that holds only the date and time. Items, prices, the
-    note and the photo are not in the barcode, and it contains no device
-    identifier.
+    Each generated receipt includes a real, scannable Code&nbsp;128 barcode. It
+    encodes only the date and time you set for that receipt, as a plain
+    <code>YYYYMMDDHHMMSS</code> number — for example
+    <code>20260818221005</code>. It contains no personal information and no
+    device identifier.
   </p>
   <p>
     Because it is a working barcode, anyone who can see the finished image can
-    scan it and read the store or place name, the date and time, and the
-    customer name. Keep this in mind before sharing a receipt publicly.
+    scan it and read that date and time. Keep this in mind before sharing a
+    receipt publicly.
   </p>
 
   <h2>Data stored on your device</h2>
